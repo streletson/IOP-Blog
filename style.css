@@ -1,0 +1,63 @@
+.encabezado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 38, 0);
+    width: 100vw;
+    height: 20vh;
+}
+.cuerpo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(17, 255, 0);
+    width: 100vw;
+    height: max-content;
+    margin-top: 1vw;
+}
+h2{
+    text-align: center;
+}
+.cuerpo h3{
+    text-align: center;
+}
+.cuerpo a {
+    background-color: rgb(133, 62, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    height: max-content;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 4vh;
+    margin-bottom: 2vh;
+}
+#vody{
+    background-image:url(sddefault.jpg);
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: 100vh 100vw;
+}
+video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40vw;
+    height: 40vh;
+}
+#vody a {
+    background-color: rgb(133, 62, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+    height: max-content;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    font-size: 4vh;
+    margin-bottom: 2vh;
+}
